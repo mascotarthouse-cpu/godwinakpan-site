@@ -1,5 +1,38 @@
 [
  {
+  "shape": "Portrait portfolio",
+  "theme": "custom",
+  "axes": "light/grotesk-heavy/neutral",
+  "hero": "profile edge to edge, gazing into the headline",
+  "nav": "edge-aligned",
+  "footer": "one line",
+  "imagery": "user portraits 4, client work 6",
+  "photos": [],
+  "entry": "breathe takes one breath",
+  "fingerprint": "profile-lens-reel-names-dial-lives-contact",
+  "sections": [
+   "Hero",
+   "Lens",
+   "Reel",
+   "Client names",
+   "Year dial",
+   "Beyond",
+   "Contact"
+  ],
+  "signature": "Head, Heart, Hand lens on one portrait",
+  "waived": [
+   "7b",
+   "22",
+   "23",
+   "39b",
+   "59",
+   "83"
+  ],
+  "prompt": "redesign after feedback: Inter, minimal, interactive, bold crops",
+  "date": "2026-12-25",
+  "mode": "build"
+ },
+ {
   "shape": "Portfolio with one opened case",
   "theme": "studio",
   "axes": "light/roman-serif/warm",
