@@ -1,0 +1,29 @@
+[
+ {
+  "shape": "Portfolio with one opened case",
+  "theme": "studio",
+  "axes": "light/roman-serif/warm",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "mast",
+  "imagery": "user photographs 3, published covers 5",
+  "photos": [],
+  "entry": "sightline draws once",
+  "fingerprint": "stage-index-case-split-list-contact",
+  "sections": [
+   "Hero",
+   "Index",
+   "Case",
+   "Split",
+   "Statement list",
+   "Contact"
+  ],
+  "signature": "sightline from portrait to the eagle eye in the logo",
+  "waived": [
+   "44c"
+  ],
+  "prompt": "one-page site for Godwin Akpan",
+  "date": "2026-12-25",
+  "mode": "build"
+ }
+]
